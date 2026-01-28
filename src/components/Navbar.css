@@ -1,0 +1,72 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 40px;
+  background-color: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+.navbar-center {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #e5e7eb;
+  font-weight: 500;
+  position: relative;
+}
+
+.nav-link:hover {
+  color: #38bdf8;
+}
+
+.nav-link.active {
+  color: #38bdf8;
+}
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+}
+.btn {
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.login-btn {
+  color: #38bdf8;
+  border: 1px solid #38bdf8;
+}
+
+.login-btn:hover {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+.signup-btn {
+  background-color: #38bdf8;
+  color: #0f172a;
+}
+
+.signup-btn:hover {
+  background-color: #0ea5e9;
+}
